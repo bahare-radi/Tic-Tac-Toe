@@ -1,0 +1,100 @@
+/* App.css */
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: black;
+  margin: 0;
+  padding: 20px;
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.game-board {
+  background: red;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px ;
+  margin-top: 40px;
+  width: 400px;
+  height: 400px;
+  margin-left: 150px;
+ 
+}
+
+.game-info {
+  background: red;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: left;
+  text-align: center;
+  margin-top: 40px;
+  
+
+}
+
+.status {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+  font-weight: bold;
+
+  
+}
+
+.board-row:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.square {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 60px;
+  margin: 2px;
+  padding: 0;
+  background: red;
+  border: 3px solid black;
+  border-radius: 50px;
+  float: left;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  background-color: red;
+  width: 120px;
+  height:120px;
+  margin-left: 10px;
+}
+
+.square1 {
+  font-weight: bold;
+  padding: 0;
+  border: 3px solid black;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  background-color: yellow;
+  margin-left: 10px;
+  width: 150px;
+}
+
+.square:hover {
+  background-color: yellow;
+}
+
+.square:focus {
+  outline: 2px solid red;
+}
+
+ol {
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+}
